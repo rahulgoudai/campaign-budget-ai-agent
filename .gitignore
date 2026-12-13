@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.runtime/
+traces/
+dataset/
+output.csv
+*.log
+.DS_Store
