@@ -8,3 +8,19 @@ dataset/
 output.csv
 *.log
 .DS_Store
+
+# Additional env, IDE/agent, and credential exclusions
+.env.*
+!.env.example
+venv/
+env/
+.gemini/
+.antigravity/
+.vscode/
+.idea/
+credentials.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
