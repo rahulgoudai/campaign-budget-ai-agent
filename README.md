@@ -70,3 +70,5 @@ Fixing both bugs lifted sample allocation F1 to **0.9811** with **270/270** exac
 My lowest score in the competition was **Output CSV (19.9 / 30)**. Using only smaller, non-frontier models kept the pipeline safely inside free-tier rate limits, but it produced weaker answers on the harder reasoning cases and cost me a higher rank.
 
 In a next version, I would keep the deterministic Python tools, validator, and local creative cache, and add a simple router that sends only the toughest reasoning cases to a stronger frontier model—improving output quality while still staying within RPM, TPM, and RPD limits.
+
+> **Architecture & Debugging Notes:** See the [Project Wiki](https://github.com/rahulgoudai/campaign-budget-ai-agent/wiki) for the pipeline diagram, calibration log, and v2 roadmap.
